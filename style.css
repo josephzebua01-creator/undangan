@@ -1,0 +1,330 @@
+/* Reset & Variabel Warna */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-sage: #f4f6f4;
+    --primary-sage: #6e816e;
+    --dark-sage: #4a574a;
+    --gold: #c5a059;
+    --text-dark: #2c3531;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--text-dark);
+    background-color: var(--bg-sage);
+    overflow-x: hidden;
+}
+
+/* --- Halaman Amplop (index.html) --- */
+.envelope-body {
+    background: linear-gradient(135deg, #e2eae2 0%, #cbd5cb 100%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.envelope-container {
+    width: 90%;
+    max-width: 500px;
+    perspective: 1000px;
+}
+
+.envelope-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+    border: 1px solid rgba(110, 129, 110, 0.2);
+    position: relative;
+}
+
+.envelope-card::before {
+    content: '';
+    position: absolute;
+    top: 15px; bottom: 15px; left: 15px; right: 15px;
+    border: 1px solid var(--gold);
+    border-radius: 10px;
+    pointer-events: none;
+    opacity: 0.5;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 4px;
+    color: var(--primary-sage);
+    text-transform: uppercase;
+    margin-bottom: 15px;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--dark-sage);
+    margin-bottom: 40px;
+}
+
+.tamu-text {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: #777;
+}
+
+.tamu-name {
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: var(--dark-sage);
+    margin: 10px 0 40px 0;
+}
+
+.btn-open {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-sage);
+    color: var(--white);
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    border: 1px solid transparent;
+    box-shadow: 0 4px 15px rgba(110, 129, 110, 0.3);
+}
+
+.btn-open:hover {
+    background-color: var(--white);
+    color: var(--primary-sage);
+    border: 1px solid var(--primary-sage);
+}
+
+/* --- Halaman Utama (Undangan.html) --- */
+.main-invitation {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: var(--white);
+    min-height: 100vh;
+    box-shadow: 0 0 30px rgba(0,0,0,0.03);
+    position: relative;
+    z-index: 1;
+}
+
+section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.hero-section {
+    padding-top: 100px;
+    background: linear-gradient(to bottom, rgba(244,246,244,0.5), var(--white));
+}
+
+.hero-section p {
+    font-style: italic;
+    font-size: 1.1rem;
+    max-width: 80%;
+    margin: 0 auto 30px auto;
+    color: #666;
+}
+
+.couple-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 400;
+    color: var(--dark-sage);
+}
+
+.ampersand {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    margin: 10px 0;
+    font-style: italic;
+}
+
+.wedding-date {
+    margin-top: 30px;
+    font-size: 1.3rem;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+}
+
+/* Countdown */
+.countdown-section {
+    background-color: var(--bg-sage);
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.countdown-section h3 {
+    margin-bottom: 20px;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+.countdown-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.countdown-item span {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--primary-sage);
+}
+
+.countdown-item p {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+/* Detail Acara */
+.event-card {
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    background-color: #fafbfa;
+}
+
+.event-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--dark-sage);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    font-weight: 400;
+}
+
+.event-card .time {
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* --- Bagian Galeri Foto --- */
+.gallery-section {
+    padding: 60px 20px;
+    background-color: #ffffff;
+}
+
+.section-title h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: var(--dark-sage);
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+
+.section-subtitle {
+    font-style: italic;
+    font-size: 0.95rem;
+    color: #888;
+    margin-bottom: 35px;
+}
+
+.main-photo-container {
+    width: 100%;
+    margin-bottom: 20px;
+    border: 1px solid rgba(197, 160, 89, 0.4);
+    padding: 10px;
+    background-color: #fbfbfb;
+    border-radius: 4px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.main-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.grid-item {
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    padding: 6px;
+    background-color: #fbfbfb;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    overflow: hidden;
+}
+
+.grid-item .gallery-img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 2px;
+    transition: transform 0.5s ease;
+}
+
+.grid-item:hover .gallery-img {
+    transform: scale(1.08);
+}
+
+/* Musik Button */
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: var(--primary-sage);
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+}
+
+footer {
+    padding: 40px 30px 80px 30px;
+    text-align: center;
+    background-color: var(--bg-sage);
+    font-size: 1.1rem;
+}
+
+/* --- Efek Kelopak Bunga Berjatuhan --- */
+.petal {
+    position: fixed;
+    top: -10%;
+    z-index: 99;
+    pointer-events: none;
+    border-radius: 150% 0 150% 150%;
+    opacity: 0.8;
+    filter: drop-shadow(0 0 5px rgba(255,255,255,0.6));
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg) translateX(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(110vh) rotate(720deg) translateX(100px);
+        opacity: 0;
+    }
+}

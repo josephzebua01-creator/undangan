@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Nobita & Shizuka</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="wedding-music" loop autoplay>
+        <source src="1.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="music-toggle" class="music-btn">🎵</button>
+
+    <main class="main-invitation">
+        <section class="hero-section">
+            <p>Maha Suci Allah yang telah menciptakan makhluk-Nya berpasang-pasangan...</p>
+            <h2 class="couple-name">Nobita Nobi</h2>
+            <p class="ampersand">&</p>
+            <h2 class="couple-name">Shizuka Minamoto</h2>
+            <p class="wedding-date">7 Agustus 2026</p>
+        </section>
+
+        <section class="countdown-section">
+            <h3>Menuju Hari Bahagia</h3>
+            <div class="countdown-container">
+                <div class="countdown-item"><span id="days">00</span><p>Hari</p></div>
+                <div class="countdown-item"><span id="hours">00</span><p>Jam</p></div>
+                <div class="countdown-item"><span id="minutes">00</span><p>Menit</p></div>
+                <div class="countdown-item"><span id="seconds">00</span><p>Detik</p></div>
+            </div>
+        </section>
+
+        <section class="details-section">
+            <div class="event-card">
+                <h3>Akad Nikah</h3>
+                <p class="time">Pukul 09.00 WIB - Selesai</p>
+                <p class="venue"><strong>Bali Room</strong><br>Hotel Indonesia Kempinski Jakarta, Jl. M.H. Thamrin No.1, RT.1/RW.5, Menteng, Kec. Menteng, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10310</p>
+            </div>
+            <div class="event-card">
+                <h3>Resepsi</h3>
+                <p class="time">Pukul 11.00 WIB - 15.00 WIB</p>
+                <p class="venue"><strong>Wisma Sangehao</strong><br>Jl.. Diponegoro No.391, Sifalaete Tabaloho, Kec. Gunungsitoli, Kota Gunungsitoli, Sumatera Utara 22811</p>
+            </div>
+        </section>
+
+        <section class="gallery-section">
+            <div class="section-title">
+                <h3>Momen Bahagia Kami</h3>
+                <p class="section-subtitle">Kisah cinta yang tumbuh bersama waktu</p>
+            </div>
+            
+            <div class="main-photo-container">
+                <img src="1.jpg" alt="Nobita dan Shizuka Utama" class="gallery-img main-img">
+            </div>
+
+            <div class="gallery-grid">
+                <div class="grid-item">
+                    <img src="2.jpg" alt="Nobita Shizuka 1" class="gallery-img">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=300" alt="Nobita Shizuka 2" class="gallery-img">
+                </div>
+                <div class="grid-item">
+                    <img src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?q=80&w=300" alt="Nobita Shizuka 3" class="gallery-img">
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.</p>
+            <p style="margin-top: 30px; font-weight: 600;">Kami yang berbahagia,<br>Keluarga Nobita & Shizuka</p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

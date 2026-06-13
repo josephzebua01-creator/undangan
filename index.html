@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Nobita & Shizuka</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+</head>
+<body class="envelope-body">
+
+    <div class="envelope-container">
+        <div class="envelope-card">
+            <p class="subtitle">THE WEDDING OF</p>
+            <h1 class="hero-title">Nobita & Shizuka</h1>
+            <p class="tamu-text">Kepada Bapak/Ibu/Saudara/i:</p>
+            <div class="tamu-name" id="nama-tamu">Tamu Undangan</div>
+            
+            <a href="Undangan.html" class="btn-open">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" style="margin-right: 8px;">
+                    <path d="M.5 3A1.5 1.5 0 0 0 0 4.5v7A1.5 1.5 0 0 0 1.5 13h13a1.5 1.5 0 0 0 1.5-1.5v-7A1.5 1.5 0 0 0 14.5 3zm13 1a.5.5 0 0 1 .5.5v1.4L8.333 9.333a.5.5 0 0 1-.666 0L1 5.9V4.5a.5.5 0 0 1 .5-.5zM1 7.214l4.286 2.858L1 12.93zm14 5.716-4.286-2.858L15 7.214zM5.923 10.166 8 11.55l2.077-1.384 3.1 2.066H2.823z"/>
+                </svg>
+                Buka Undangan
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Mengambil nama tamu dari URL (contoh: index.html?to=Suneo)
+        const urlParams = new URLSearchParams(window.location.search);
+        const tamu = urlParams.get('to');
+        if (tamu) {
+            document.getElementById('nama-tamu').innerText = tamu;
+        }
+    </script>
+</body>
+</html>
